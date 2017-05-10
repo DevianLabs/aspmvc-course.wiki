@@ -8,7 +8,7 @@
 ### C#
 
 * [LINQ](https://msdn.microsoft.com/en-us/library/bb397926.aspx)
-  * (Query Execution)[https://msdn.microsoft.com/en-us/library/bb738633.aspx]
+  * [Query Execution](https://msdn.microsoft.com/en-us/library/bb738633.aspx)
 * [Lambda Expressions](https://docs.microsoft.com/en-us/dotnet/articles/csharp/programming-guide/statements-expressions-operators/lambda-expressions)
 
 ### Web
