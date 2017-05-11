@@ -16,6 +16,7 @@
 
 ### ORM
 
+* [Introduction to Entity Framework](https://msdn.microsoft.com/en-us/library/aa937723(v=vs.113).aspx)
 * [Differences Between NHibernate and Entity Framework](https://weblogs.asp.net/ricardoperes/differences-between-nhibernate-and-entity-framework)
 
 ### Web
