@@ -27,4 +27,8 @@
 
 * [Programming ASP.NET MVC 5 by Nimit Joshi - free book](https://drive.google.com/open?id=0B6nX1eL9-oOwMWhtZUtuSFFPb2c)
 
+* [Applying Domain-Driven Design and Patterns with CSharp and .NET by Jimmy Nilsson](https://drive.google.com/open?id=0B6nX1eL9-oOwTXRJMnBpeUd2MDA)
+
 * [N-Layered Domain-Oriented Architecture Guide with .NET 4.0](https://drive.google.com/file/d/0B6nX1eL9-oOwZ1oxYm9wcjM4bFE/view?usp=sharing)
+
+
