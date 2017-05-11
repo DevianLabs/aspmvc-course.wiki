@@ -8,13 +8,14 @@
 
 ### C#
 
+* [C# Reference](https://docs.microsoft.com/en-us/dotnet/articles/csharp/language-reference/index)
 * [LINQ](https://msdn.microsoft.com/en-us/library/bb397926.aspx)
   * [Query Execution](https://msdn.microsoft.com/en-us/library/bb738633.aspx)
 * [Lambda Expressions](https://docs.microsoft.com/en-us/dotnet/articles/csharp/programming-guide/statements-expressions-operators/lambda-expressions)
 
 ### ORM
 
-[Differences Between NHibernate and Entity Framework](https://weblogs.asp.net/ricardoperes/differences-between-nhibernate-and-entity-framework)
+* [Differences Between NHibernate and Entity Framework](https://weblogs.asp.net/ricardoperes/differences-between-nhibernate-and-entity-framework)
 
 ### Web
 
