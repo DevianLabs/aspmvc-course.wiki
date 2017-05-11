@@ -30,6 +30,7 @@
 * [Should my database calls be Asynchronous? - Rick Anderson](https://blogs.msdn.microsoft.com/rickandy/2009/11/14/should-my-database-calls-be-asynchronous/)
 * [Fluent Progamming - Mig Salazar](http://migsalazar.com/2016/06/13/fluent-programming-net/)
 * [Web testing / Canopy - Mig Salazar](http://migsalazar.com/2014/08/20/web-testing-canopy/)
+* [Entity Framework 6 (7) vs NHibernate 4: DDD perspective](http://enterprisecraftsmanship.com/2014/11/29/entity-framework-6-7-vs-nhibernate-4-ddd-perspective/)
 
 ## Libros
 
