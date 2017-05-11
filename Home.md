@@ -24,17 +24,15 @@
 
 * [XSRF/CSRF Prevention in ASP.NET MVC and Web Pages](https://docs.microsoft.com/en-us/aspnet/mvc/overview/security/xsrfcsrf-prevention-in-aspnet-mvc-and-web-pages)
 
-## Artículos y Blog post:
+## Artículos y Blog post
 
-* [Fluent Progamming - migsalazar.com](http://migsalazar.com/2016/06/13/fluent-programming-net/)
-* [Differences Between NHibernate and Entity Framework](https://weblogs.asp.net/ricardoperes/differences-between-nhibernate-and-entity-framework)
+* [Fluent Progamming - Mig Salazar](http://migsalazar.com/2016/06/13/fluent-programming-net/)
+* [Differences Between NHibernate and Entity Framework -  Ricardo Peres](https://weblogs.asp.net/ricardoperes/differences-between-nhibernate-and-entity-framework)
 
-## Libros:
+## Libros
 
 * [Programming ASP.NET MVC 5 by Nimit Joshi - free book](https://drive.google.com/open?id=0B6nX1eL9-oOwMWhtZUtuSFFPb2c)
 
 * [Applying Domain-Driven Design and Patterns with CSharp and .NET by Jimmy Nilsson](https://drive.google.com/open?id=0B6nX1eL9-oOwTXRJMnBpeUd2MDA)
 
 * [N-Layered Domain-Oriented Architecture Guide with .NET 4.0](https://drive.google.com/file/d/0B6nX1eL9-oOwZ1oxYm9wcjM4bFE/view?usp=sharing)
-
-
