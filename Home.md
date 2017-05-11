@@ -1,11 +1,6 @@
 # Recursos
 
-## Enlaces: 
-
-### ASP.NET
-
-* [ASP.NET MVC Guidance](https://docs.microsoft.com/en-us/aspnet/mvc/overview/)
-* [DDD N-Layered .NET 4](https://blogs.msdn.microsoft.com/cesardelatorre/2010/03/25/our-brand-new-ddd-n-layered-net-4-0-architecture-guide-book-and-sample-app-in-codeplex/)
+## Documentación y Referencias: 
 
 ### C#
 
@@ -14,14 +9,25 @@
   * [Query Execution](https://msdn.microsoft.com/en-us/library/bb738633.aspx)
 * [Lambda Expressions](https://docs.microsoft.com/en-us/dotnet/articles/csharp/programming-guide/statements-expressions-operators/lambda-expressions)
 
+### ASP.NET
+
+* [ASP.NET MVC Guidance](https://docs.microsoft.com/en-us/aspnet/mvc/overview/)
+
+### Arquitectura
+* [DDD N-Layered .NET 4](https://blogs.msdn.microsoft.com/cesardelatorre/2010/03/25/our-brand-new-ddd-n-layered-net-4-0-architecture-guide-book-and-sample-app-in-codeplex/)
+
 ### ORM
 
 * [Introduction to Entity Framework](https://msdn.microsoft.com/en-us/library/aa937723(v=vs.113).aspx)
-* [Differences Between NHibernate and Entity Framework](https://weblogs.asp.net/ricardoperes/differences-between-nhibernate-and-entity-framework)
 
 ### Web
 
 * [XSRF/CSRF Prevention in ASP.NET MVC and Web Pages](https://docs.microsoft.com/en-us/aspnet/mvc/overview/security/xsrfcsrf-prevention-in-aspnet-mvc-and-web-pages)
+
+## Artículos y Blog post:
+
+* [Fluent Progamming - migsalazar.com](http://migsalazar.com/2016/06/13/fluent-programming-net/)
+* [Differences Between NHibernate and Entity Framework](https://weblogs.asp.net/ricardoperes/differences-between-nhibernate-and-entity-framework)
 
 ## Libros:
 
