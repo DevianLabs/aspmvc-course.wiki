@@ -45,6 +45,7 @@
 ## Tutoriales
 
 * [Getting started with ef using mvc](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
+* [Implementing the Repository and Unit of Work Patterns in an ASP.NET MVC Application](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application)
 
 ## Tmp
 * [Try windows server 2012](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2012-r2)
