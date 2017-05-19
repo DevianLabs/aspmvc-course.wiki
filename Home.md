@@ -44,10 +44,10 @@
 
 ## Tutoriales
 
-https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application
+* [Getting started with ef using mvc](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
 
 ## Tmp
-[Try windows server 2012](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2012-r2)
-[SQL Server Express Ed. 2016](https://www.microsoft.com/en-us/sql-server/sql-server-editions-express)
-[SQLServer2016-SSEI-Expr](https://drive.google.com/open?id=0B6nX1eL9-oOwd0hfVmVacmx5MTA)
+* [Try windows server 2012](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2012-r2)
+* [SQL Server Express Ed. 2016](https://www.microsoft.com/en-us/sql-server/sql-server-editions-express)
+* [SQLServer2016-SSEI-Expr](https://drive.google.com/open?id=0B6nX1eL9-oOwd0hfVmVacmx5MTA)
 
