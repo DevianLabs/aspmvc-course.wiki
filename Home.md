@@ -14,6 +14,7 @@
 * [ASP.NET MVC Guidance](https://docs.microsoft.com/en-us/aspnet/mvc/overview/)
 
 ### Arquitectura
+* [mplementing the Repository and Unit of Work Patterns in an ASP.NET MVC Application](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application)
 * [DDD N-Layered .NET 4](https://blogs.msdn.microsoft.com/cesardelatorre/2010/03/25/our-brand-new-ddd-n-layered-net-4-0-architecture-guide-book-and-sample-app-in-codeplex/)
 
 ### ORM
